@@ -1,7 +1,6 @@
 # Customer Support Quality Analysis — Data Analysis Set B
 
 **Student Name:** Parth Patel
-**Student ID:** 12787
 **Assigned Set:** Set B
 
 ## 1. Business Objective
