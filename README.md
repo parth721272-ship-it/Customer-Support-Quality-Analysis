@@ -1,7 +1,8 @@
-# Customer Support Quality Analysis | Data Analysis Set B
+# Practical Mock Exam 1 | Customer Support Quality Analysis
 
 **Author:** Parth Patel  
-**Assigned Set:** Set B
+**Repository:** Practical Mock Exam 1  
+**Analysis:** Customer Support Quality Analysis
 
 ## Business Objective
 Analyze customer-support ticket records to compare resolution performance and service quality across support teams, departments, and channels.
