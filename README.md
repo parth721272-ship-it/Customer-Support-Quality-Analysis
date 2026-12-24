@@ -1,4 +1,4 @@
-# Practical Mock Exam 1 | Customer Support Quality Analysis
+# Customer Support Quality Analysis
 
 **Author:** Parth Patel  
 **Repository:** Practical Mock Exam 1  
